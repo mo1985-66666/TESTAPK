@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Router</string>
+
+    <!-- Setup -->
+    <string name="setup_title">Connect to your router</string>
+    <string name="setup_subtitle">Works with Fiberhome HG6145D2 and compatible HG61xx routers over local Wi-Fi.</string>
+    <string name="label_router_ip">Router address</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_connecting">Connecting…</string>
+    <string name="help_sticker_link">Where do I find the username and password?</string>
+    <string name="help_sticker_body">Check the sticker printed underneath your router. Look for "Web Login" or "User / Password" (usually printed next to 192.168.1.1).</string>
+    <string name="connected_success">Connected to %1$s</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="validation_ip">Enter a valid local IP address (for example 192.168.1.1)</string>
+    <string name="validation_required">Username and password are required</string>
+
+    <!-- Login Errors -->
+    <string name="err_login_already_in_use">Someone is already logged in to the router. Log out from the browser and try again.</string>
+    <string name="err_login_locked">Too many wrong attempts. Wait a few minutes and try again.</string>
+    <string name="err_login_disabled">This router account is disabled.</string>
+    <string name="err_login_wrong_creds">Username or password is wrong.</string>
+    <string name="err_login_unavailable">User account is currently unavailable.</string>
+    <string name="err_login_failed">Login failed. Check that you are on your home Wi-Fi and try again.</string>
+    <string name="err_login_timeout">Router did not respond in time. Verify the IP address and Wi-Fi connection.</string>
+    <string name="err_login_cert_rejected">Connection cancelled because the router certificate was not trusted.</string>
+    <string name="err_login_cert_changed">Security warning: the router certificate changed. Connection blocked to protect your password.</string>
+    <string name="err_whitelist_mode">Safety stop: your router is currently in Allow-list (Whitelist) mode. To prevent locking everyone out, blocking is disabled. Switch the router to Deny-list (Blacklist) mode first.</string>
+    <string name="err_methods_missing">Wi-Fi client or ACL method names are not configured yet. Open Settings → Advanced → Learn Mode to capture them from your router.</string>
+
+    <!-- Certificate Dialog -->
+    <string name="cert_dialog_title">Trust router certificate?</string>
+    <string name="cert_dialog_body">This router uses its own self-signed certificate. Only trust it if you are connected to your own home Wi-Fi.
+
+SHA-256 fingerprint:</string>
+    <string name="cert_changed_title">Certificate changed</string>
+    <string name="cert_changed_body">The router certificate fingerprint does not match the one you approved before. This could mean a firmware reset or someone intercepting your connection.
+
+Approved:
+%1$s
+
+Received:
+%2$s</string>
+    <string name="action_trust">Trust &amp; continue</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_update_trust">Reset trust</string>
+
+    <!-- Devices -->
+    <string name="tab_online">Online</string>
+    <string name="tab_blocked">Blocked</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_reconnecting">Reconnecting…</string>
+    <string name="devices_online_count">%1$d online</string>
+    <string name="last_updated">Updated %1$s</string>
+    <string name="unknown_device">Unknown device</string>
+    <string name="this_phone">This phone</string>
+    <string name="badge_new">New</string>
+    <string name="action_allowed">Allowed</string>
+    <string name="action_blocked">Blocked</string>
+    <string name="action_unblock">Unblock</string>
+    <string name="action_block">Block</string>
+    <string name="search_devices">Search name, IP or MAC</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_signal">Signal</string>
+    <string name="sort_newest">Newest</string>
+    <string name="refresh">Refresh</string>
+    <string name="rename_device">Rename device</string>
+    <string name="nickname_hint">Nickname (saved on this phone)</string>
+    <string name="action_save">Save</string>
+    <string name="empty_online">No connected devices found.</string>
+    <string name="empty_blocked">No blocked devices. Any device you block will appear here, even when offline.</string>
+    <string name="confirm_block_title">Block device?</string>
+    <string name="confirm_block_message">Block %1$s? It will lose Wi-Fi access until you unblock it.</string>
+    <string name="confirm_unblock_title">Unblock device?</string>
+    <string name="confirm_unblock_message">Allow %1$s to reconnect to Wi-Fi?</string>
+    <string name="msg_blocked_ok">Blocked %1$s</string>
+    <string name="msg_unblocked_ok">Unblocked %1$s</string>
+    <string name="msg_action_failed">Router error: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_router_section">Router connection</string>
+    <string name="settings_edit_credentials">Edit address and login</string>
+    <string name="settings_refresh_interval">Auto-refresh interval</string>
+    <string name="interval_15s">15 seconds</string>
+    <string name="interval_30s">30 seconds</string>
+    <string name="interval_60s">60 seconds</string>
+    <string name="interval_off">Off</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_tools">Router tools</string>
+    <string name="settings_open_full_ui">Open full router page</string>
+    <string name="settings_learn_mode">Learn Mode (Advanced)</string>
+    <string name="settings_learn_mode_desc">Discover Fiberhome ajaxmethod names for your firmware</string>
+    <string name="settings_forget_router">Forget router</string>
+    <string name="forget_confirm_title">Forget router?</string>
+    <string name="forget_confirm_body">This removes saved credentials, the trusted certificate fingerprint, nicknames, and learned method overrides.</string>
+    <string name="action_forget">Forget</string>
+    <string name="settings_about">About &amp; help</string>
+    <string name="help_private_mac_title">Private / random MAC addresses</string>
+    <string name="help_private_mac_body">Modern phones use a random MAC address per Wi-Fi network. If a blocked phone reconnects with a different address, turn off Private/Randomized MAC in that phone's Wi-Fi settings for this network.</string>
+    <string name="help_one_session_title">Single admin session</string>
+    <string name="help_one_session_body">Fiberhome routers allow only one logged-in admin session at a time. This app automatically logs out after 2 minutes in the background so you can still open the router page from a browser.</string>
+    <string name="settings_saved">Settings saved</string>
+
+    <!-- Learn Mode -->
+    <string name="learn_title">Learn Mode</string>
+    <string name="learn_instructions">Open your router's Wi-Fi Client List and MAC Filter (ACL) pages below. Add and delete one test entry, then tap Captured Calls to assign each method name. Passwords are always masked.</string>
+    <string name="learn_tab_browser">Router UI</string>
+    <string name="learn_tab_calls">Captured (%1$d)</string>
+    <string name="learn_clear">Clear log</string>
+    <string name="learn_empty">No ajaxmethod calls captured yet. Browse the router pages in the Router UI tab.</string>
+    <string name="assign_none">Not assigned</string>
+    <string name="assign_clients">Clients list</string>
+    <string name="assign_acl_get">ACL read</string>
+    <string name="assign_acl_add">ACL add</string>
+    <string name="assign_acl_delete">ACL delete</string>
+    <string name="learn_save_overrides">Save overrides</string>
+    <string name="learn_saved">Saved method overrides</string>
+    <string name="full_router_title">Full router page</string>
+    <string name="action_back">Back</string>
+    <string name="action_logout">Log out</string>
+</resources>

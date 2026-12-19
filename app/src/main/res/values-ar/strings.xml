@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">راوتري</string>
+
+    <!-- Setup -->
+    <string name="setup_title">الاتصال بالراوتر</string>
+    <string name="setup_subtitle">يعمل مع راوتر Fiberhome HG6145D2 والأجهزة المتوافقة على شبكة الواي فاي المحلية.</string>
+    <string name="label_router_ip">عنوان الراوتر</string>
+    <string name="label_username">اسم المستخدم</string>
+    <string name="label_password">كلمة المرور</string>
+    <string name="action_connect">اتصال</string>
+    <string name="action_connecting">جارٍ الاتصال…</string>
+    <string name="help_sticker_link">أين أجد اسم المستخدم وكلمة المرور؟</string>
+    <string name="help_sticker_body">راجع الملصق الموجود أسفل الراوتر. ابحث عن اسم المستخدم وكلمة المرور الخاصة بصفحة الإعدادات (عادةً بجوار 192.168.1.1).</string>
+    <string name="connected_success">تم الاتصال بـ %1$s</string>
+    <string name="show_password">إظهار كلمة المرور</string>
+    <string name="hide_password">إخفاء كلمة المرور</string>
+    <string name="validation_ip">أدخل عنوان IP محلي صحيح (مثال: 192.168.1.1)</string>
+    <string name="validation_required">اسم المستخدم وكلمة المرور مطلوبان</string>
+
+    <!-- Login Errors -->
+    <string name="err_login_already_in_use">يوجد شخص آخر مسجل الدخول إلى الراوتر. سجل الخروج من المتصفح ثم حاول مرة أخرى.</string>
+    <string name="err_login_locked">محاولات خاطئة كثيرة. انتظر بضع دقائق ثم حاول مرة أخرى.</string>
+    <string name="err_login_disabled">هذا الحساب معطّل في إعدادات الراوتر.</string>
+    <string name="err_login_wrong_creds">اسم المستخدم أو كلمة المرور غير صحيحة.</string>
+    <string name="err_login_unavailable">حساب المستخدم غير متاح حالياً.</string>
+    <string name="err_login_failed">فشل تسجيل الدخول. تأكد من اتصالك بشبكة الواي فاي المنزلية ثم حاول مجدداً.</string>
+    <string name="err_login_timeout">لم يستجب الراوتر في الوقت المحدد. تأكد من العنوان واتصال الواي فاي.</string>
+    <string name="err_login_cert_rejected">تم إلغاء الاتصال لأن شهادة الراوتر لم يتم الوثوق بها.</string>
+    <string name="err_login_cert_changed">تحذير أمني: تغيّرت شهادة الراوتر. تم حظر الاتصال لحماية كلمة المرور.</string>
+    <string name="err_whitelist_mode">إيقاف أمان: الراوتر يعمل حالياً بوضع القائمة البيضاء (السماح فقط). تم تعطيل الحظر لتجنب فصل جميع الأجهزة. حوّل الراوتر إلى القائمة السوداء (الحظر) أولاً.</string>
+    <string name="err_methods_missing">لم يتم تحديد أسماء أوامر الراوتر بعد. افتح الإعدادات ← متقدم ← وضع التعلّم لالتقاطها تلقائياً.</string>
+
+    <!-- Certificate Dialog -->
+    <string name="cert_dialog_title">الوثوق بشهادة الراوتر؟</string>
+    <string name="cert_dialog_body">يستخدم هذا الراوتر شهادة أمان موقّعة ذاتياً. وافق فقط إذا كنت متصلاً بشبكة الواي فاي المنزلية الخاصة بك.
+
+بصمة SHA-256:</string>
+    <string name="cert_changed_title">تغيّرت شهادة الراوتر</string>
+    <string name="cert_changed_body">بصمة شهادة الراوتر لا تطابق البصمة التي وافقت عليها مسبقاً. قد يحدث ذلك بعد إعادة ضبط المصنع أو بسبب محاولة اعتراض.
+
+المعتمدة:
+%1$s
+
+المستلمة:
+%2$s</string>
+    <string name="action_trust">وثوق ومتابعة</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_update_trust">تحديث الثقة</string>
+
+    <!-- Devices -->
+    <string name="tab_online">متصل الآن</string>
+    <string name="tab_blocked">محظور</string>
+    <string name="status_connected">متصل</string>
+    <string name="status_reconnecting">جارٍ إعادة الاتصال…</string>
+    <string name="devices_online_count">%1$d متصل</string>
+    <string name="last_updated">آخر تحديث %1$s</string>
+    <string name="unknown_device">جهاز غير معروف</string>
+    <string name="this_phone">هذا الجهاز</string>
+    <string name="badge_new">جديد</string>
+    <string name="action_allowed">مسموح</string>
+    <string name="action_blocked">محظور</string>
+    <string name="action_unblock">إلغاء الحظر</string>
+    <string name="action_block">حظر</string>
+    <string name="search_devices">ابحث بالاسم أو IP أو MAC</string>
+    <string name="sort_name">الاسم</string>
+    <string name="sort_signal">الإشارة</string>
+    <string name="sort_newest">الأحدث</string>
+    <string name="refresh">تحديث</string>
+    <string name="rename_device">تغيير اسم الجهاز</string>
+    <string name="nickname_hint">الاسم المخصص (محفوظ على هذا الهاتف)</string>
+    <string name="action_save">حفظ</string>
+    <string name="empty_online">لا توجد أجهزة متصلة حالياً.</string>
+    <string name="empty_blocked">لا توجد أجهزة محظورة. أي جهاز تقوم بحظره سيظهر هنا حتى لو كان غير متصل.</string>
+    <string name="confirm_block_title">حظر الجهاز؟</string>
+    <string name="confirm_block_message">هل تريد حظر %1$s؟ سيفقد الاتصال بالواي فاي حتى تلغي الحظر.</string>
+    <string name="confirm_unblock_title">إلغاء حظر الجهاز؟</string>
+    <string name="confirm_unblock_message">السماح لـ %1$s بالاتصال بالواي فاي مرة أخرى؟</string>
+    <string name="msg_blocked_ok">تم حظر %1$s</string>
+    <string name="msg_unblocked_ok">تم إلغاء حظر %1$s</string>
+    <string name="msg_action_failed">خطأ من الراوتر: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_router_section">اتصال الراوتر</string>
+    <string name="settings_edit_credentials">تعديل العنوان وبيانات الدخول</string>
+    <string name="settings_refresh_interval">التحديث التلقائي</string>
+    <string name="interval_15s">15 ثانية</string>
+    <string name="interval_30s">30 ثانية</string>
+    <string name="interval_60s">60 ثانية</string>
+    <string name="interval_off">إيقاف</string>
+    <string name="settings_language">اللغة</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_tools">أدوات الراوتر</string>
+    <string name="settings_open_full_ui">فتح صفحة الراوتر الكاملة</string>
+    <string name="settings_learn_mode">وضع التعلّم (متقدم)</string>
+    <string name="settings_learn_mode_desc">اكتشاف أسماء أوامر ajaxmethod الخاصة بإصدار جهازك</string>
+    <string name="settings_forget_router">نسيان الراوتر</string>
+    <string name="forget_confirm_title">نسيان الراوتر؟</string>
+    <string name="forget_confirm_body">سيتم حذف بيانات الدخول وبصمة الشهادة والأسماء المخصصة وإعدادات وضع التعلّم.</string>
+    <string name="action_forget">حذف</string>
+    <string name="settings_about">حول التطبيق ومساعدة</string>
+    <string name="help_private_mac_title">ملاحظة العنوان العشوائي (Private MAC)</string>
+    <string name="help_private_mac_body">تستخدم الهواتف الحديثة عنوان MAC عشوائياً لكل شبكة. إذا عاد جهاز محظور للاتصال بعنوان مختلف، يجب إيقاف خيار عنوان MAC الخاص/العشوائي من إعدادات الواي فاي على ذلك الهاتف.</string>
+    <string name="help_one_session_title">جلسة دخول واحدة فقط</string>
+    <string name="help_one_session_body">يسمح راوتر Fiberhome بجلسة مدير واحدة في نفس الوقت. يسجّل التطبيق الخروج تلقائياً بعد دقيقتين في الخلفية حتى تتمكن من الدخول من المتصفح.</string>
+    <string name="settings_saved">تم حفظ الإعدادات</string>
+
+    <!-- Learn Mode -->
+    <string name="learn_title">وضع التعلّم</string>
+    <string name="learn_instructions">افتح صفحة الأجهزة المتصلة وصفحة فلتر MAC (ACL) داخل واجهة الراوتر بالأسفل. أضف ثم احذف جهازاً تجريبياً، ثم افتح تبويب الطلبات لتعيين كل أمر. كلمات المرور يتم إخفاؤها دائماً.</string>
+    <string name="learn_tab_browser">واجهة الراوتر</string>
+    <string name="learn_tab_calls">الطلبات (%1$d)</string>
+    <string name="learn_clear">مسح السجل</string>
+    <string name="learn_empty">لم يتم التقاط أي طلبات ajaxmethod بعد. تصفّح صفحات الراوتر في التبويب الأول.</string>
+    <string name="assign_none">غير معيّن</string>
+    <string name="assign_clients">قائمة المتصلين</string>
+    <string name="assign_acl_get">قراءة الحظر (ACL)</string>
+    <string name="assign_acl_add">إضافة حظر (ACL)</string>
+    <string name="assign_acl_delete">حذف حظر (ACL)</string>
+    <string name="learn_save_overrides">حفظ الأوامر</string>
+    <string name="learn_saved">تم حفظ أوامر الراوتر</string>
+    <string name="full_router_title">صفحة الراوتر الكاملة</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_logout">تسجيل الخروج</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android's static XML network_security_config cannot take a runtime user-entered IP.
+  Global cleartext HTTP is disabled (HTTPS only). For the router's self-signed HTTPS
+  certificate, WebViewBridge.onReceivedSslError enforces strict Trust-On-First-Use (TOFU)
+  SHA-256 fingerprint pinning strictly for the single router host configured by the user,
+  and cancels every other host.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <!-- Common default Fiberhome router gateway: HTTPS only, self-signed checked in WebViewBridge -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">192.168.1.1</domain>
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </domain-config>
+</network-security-config>
